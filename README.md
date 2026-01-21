@@ -25,7 +25,7 @@ A classic, responsive Snake Game built using **HTML5**, **CSS3 (Grid)**, and **V
 1. **Start**: Open `index2.html` in any modern web browser.
 2. **Controls**:
 * **Desktop**: Use the **Arrow Keys** (Up, Down, Left, Right) to change direction.
-* **Mobile/Tablet**: Use the **On-screen directional icons** at the bottom of the game board.
+
 
 
 3. **Objective**: Eat the red food to grow and increase your score. Avoid hitting the walls or your own body.
