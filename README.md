@@ -4,7 +4,7 @@ This is a clean, modular implementation of a classic **Snake Game** using vanill
 
 # Snake Game JavaScript
 
-A classic, responsive Snake Game built using **HTML5**, **CSS3 (Grid)**, and **Vanilla JavaScript**. This project features a persistent high score system and supports both keyboard and touch/click controls for mobile compatibility.
+A classic, responsive Snake Game built using **HTML5**, **CSS3 (Grid)**, and **Vanilla JavaScript**. This project features a persistent high score system but supports only keyboard (only for pc).
 
 ## 🚀 Features
 
